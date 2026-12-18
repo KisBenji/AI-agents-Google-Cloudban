@@ -172,7 +172,7 @@ A Cloud Run webalkalmazás más megközelítést jelentett. Ott egy kész webes 
 
 Összességében az egyszerű agent felépítése volt a legáttekinthetőbb, az AI által létrehozott subagentekkel gyorsan lehetett többagent-es rendszert kialakítani, a kézi létrehozás pedig nagyobb kontrollt adott a subagentek beállítása felett.
 
-## 6. Takarítás és költségek ellenőrzése
+## 6. Költségek ellenőrzése
 
 A feladat végén a Google Cloud Billing → Reports → Live costs by SKU menüpontban ellenőrzöm a létrehozott erőforrásokhoz kapcsolódó költségeket.
 
