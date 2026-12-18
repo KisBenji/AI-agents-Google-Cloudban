@@ -35,7 +35,12 @@ AI agent: azt határozza meg, hogyan hajtsa végre a feladatot, és hogyan haszn
 RAG + Agent: együttes alkalmazásukkal olyan intelligens rendszerek építhetők, amelyek saját tudásbázisból keresnek információt, majd ezek alapján összetettebb feladatokat is elvégeznek.
 
 Tartalom:
+
 [1. Hamis RAG](./1.%20Hamis%20RAG/README.md)
+
+[2. Valós RAG – RAG Engine corpus](./2.%20Valós%20RAG%20-%20RAG%20Engine%20corpus/README.md)
+
+
 
 
 
