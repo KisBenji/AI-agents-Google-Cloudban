@@ -1,8 +1,6 @@
 # Agent és RAG 
 
-AI agentek és subagentek szerepe
-
-Az AI agentek olyan, meghatározott célra és utasításokra konfigurált mesterségesintelligencia-rendszerek, amelyek képesek önállóan végrehajtani egy adott feladatot. Nem csupán egy kérdésre válaszolnak, hanem a feladat jellegétől függően több lépést is végrehajthatnak, eszközöket használhatnak, információkat dolgozhatnak fel és más agentekkel is együttműködhetnek.
+Az AI agentek olyan, meghatározott célra és utasításokra konfigurált AI rendszerek, amelyek képesek önállóan végrehajtani egy adott feladatot. Nem csupán egy kérdésre válaszolnak, hanem a feladat jellegétől függően több lépést is végrehajthatnak, eszközöket használhatnak, információkat dolgozhatnak fel és más agentekkel is együttműködhetnek.
 
 Egy agent működésének alapját általában az alábbi elemek adják:
 
@@ -18,7 +16,7 @@ A subagentek alkalmazásával egy összetettebb feladat több kisebb részre bon
 
 Hasznossága: az agentek segítségével összetettebb munkafolyamatok automatizálhatók, a subagentek pedig lehetővé teszik, hogy az egyes részfeladatokat specializált AI-rendszerek végezzék.
 
-A RAG és az AI agentek kapcsolata
+A RAG és az AI agentek kapcsolata: 
 
 A RAG és az AI agentek nem egymás alternatívái, hanem egymást kiegészítő technológiák.
 
