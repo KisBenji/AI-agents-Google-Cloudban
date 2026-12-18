@@ -148,11 +148,11 @@ A teszt alapján a kézzel létrehozott subagentek az általános kérdések meg
 
 A tesztelés során az alábbi különbségeket tapasztaltam:
 
-| Ágens | Felépítés | Tapasztalat |
+| Agent | Felépítés | Tapasztalat |
 |---|---|---|
-| Egyszerű ágens | Egy fő ágens, subagentek nélkül | Közvetlenül válaszolt a kérdésre. |
-| AI által létrehozott subagentek | Egy fő ágens és két segédágens | Az általános kérdésnél mindkét segédágens meghívásra került. |
-| Kézzel létrehozott subagentek | Egy fő ágens és két saját kezűleg létrehozott segédágens | A konkrét ízvilágra vonatkozó kérdésnél történt subagenthívás. |
+| Egyszerű agent | Egy fő agent, subagentek nélkül | Közvetlenül válaszolt a kérdésre. |
+| AI által létrehozott subagentek | Egy fő agent és két segédágens | Az általános kérdésnél mindkét subagent meghívásra került. |
+| Kézzel létrehozott subagentek | Egy fő agent és két saját kezűleg létrehozott subagent | A konkrét ízvilágra vonatkozó kérdésnél történt subagenthívás. |
 
 A legfontosabb különbséget a subagentek aktiválásánál tapasztaltam. A második változatnál automatikusabban történt a feladatok szétosztása, míg a harmadiknál a kérdés pontos megfogalmazása is fontos volt.
 
