@@ -1,4 +1,7 @@
-# Agent és RAG 
+# AI agentek és RAG 
+
+<img width="1200" height="840" alt="image" src="https://github.com/user-attachments/assets/50a29590-009d-4af0-9c3d-00476d2973e6" />
+
 
 Az AI agentek olyan, meghatározott célra és utasításokra konfigurált AI rendszerek, amelyek képesek önállóan végrehajtani egy adott feladatot. Nem csupán egy kérdésre válaszolnak, hanem a feladat jellegétől függően több lépést is végrehajthatnak, eszközöket használhatnak, információkat dolgozhatnak fel és más agentekkel is együttműködhetnek.
 
