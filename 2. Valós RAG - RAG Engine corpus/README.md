@@ -17,7 +17,7 @@ Beállítások:
 
 A fájl feltöltése után feljegyeztem a bucket elérési útját is, amelyet a későbbi importálásnál használtam.
 
-**Bucket útvonala:** `gs://bortudas
+**Bucket útvonala:** `gs://bortudas`
 
 <img width="1170" height="487" alt="Képernyőfotó 2026-12-18 - 14 31 42" src="https://github.com/user-attachments/assets/fa77d6ef-c20d-4e05-b694-144d6125b7be" />
 
