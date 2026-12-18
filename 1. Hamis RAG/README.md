@@ -24,6 +24,9 @@ Fontos, hogy ez a megoldás még nem valódi RAG, csak egy dokumentummal kiegés
 
 6. Ezután feltettem az öt megadott kérdést, és ellenőriztem, hogy a Gemini a dokumentum alapján válaszol-e.
 
+<img width="1110" height="716" alt="Képernyőfotó 2026-12-18 - 14 15 49" src="https://github.com/user-attachments/assets/b4ee9eb8-5be0-4227-b55c-a715651b6f77" />
+
+
 ## Tesztkérdések és eredmények
 
 ### 1. kérdés – Hány palack készült a Pajados Egri Bikavér Grand Superior 2022-ből?
@@ -84,7 +87,7 @@ A Gemini helyesen jelezte, hogy nem található erre vonatkozó adat, és nem pr
 
 A teszt során mind az öt kérdésre megfelelő választ kaptam. Az első négy kérdésnél a Gemini megtalálta a szükséges információkat a feltöltött dokumentumban. Az ötödik kérdésnél pedig helyesen jelezte, hogy a fájl nem tartalmazza a keresett adatot.
 
-A feladat jól megmutatta, hogy a System instructions segítségével korlátozható a modell válaszadása. Különösen hasznos volt annak ellenőrzése, hogy hiányzó információ esetén nem próbál találgatni.
+A feladat jól megmutatta, hogy a System instructions segítségével korlátozható a modell válaszadása. Hasznos volt annak ellenőrzése, hogy hiányzó információ esetén nem próbál találgatni.
 
 **Miért nem valódi RAG ez a megoldás?**
 
@@ -94,4 +97,4 @@ Nem történt külön dokumentumfeldolgozás, szövegdarabolás (chunkolás), em
 
 A valódi RAG esetében a dokumentumokat először feldolgozzuk, kisebb részekre bontjuk, embeddingeket készítünk belőlük, majd a kérdéshez leginkább kapcsolódó részeket keressük vissza. A modell ezek alapján állítja össze a választ.
 
-Összességében ez a feladat egy egyszerű dokumentumalapú kérdezési lehetőséget mutatott be, amely jó kiindulópont a következő, már valódi RAG-megoldás kipróbálásához.
+Összességében ez a feladat egy egyszerű dokumentumalapú kérdezési lehetőséget mutatott be, amely jó kiindulópont a következő, már valódi RAG megoldás kipróbálásához.
