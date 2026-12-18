@@ -54,11 +54,9 @@ A telepített példányt a Gemini Platform → Agents → Deployments menüpontb
 <img width="1146" height="712" alt="Képernyőfotó 2026-12-18 - 15 33 19" src="https://github.com/user-attachments/assets/1f63f6e7-3254-4d7f-b73d-a1eff3725a0d" />
 
 
-### Events és Trace
+### Trace
 
-A futtatás után az Events és Trace füleket is megnéztem.
-
-A Trace részen az Invocation ID és a Total latency mező jelent meg. A Total latency értéke 0us volt. Az Events fülön az események, külön fülön pedig maga a generált válasz volt látható.
+A Trace részen az Invocation ID és a Total latency mező jelent meg. 
 
 <img width="1156" height="582" alt="Képernyőfotó 2026-12-18 - 15 53 58" src="https://github.com/user-attachments/assets/da41869e-1e15-4a8f-a609-f49bda07010b" />
 
