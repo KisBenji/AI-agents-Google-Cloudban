@@ -45,6 +45,10 @@ A Create corpus lehetőséget választottam, majd megadtam a szükséges beáll�
 | Embedding model | Text Multilingual Embedding 002 |
 |Vector database | RagManaged Cloud Spanner |
 
+<img width="1120" height="691" alt="Képernyőfotó 2026-12-18 - 14 33 57" src="https://github.com/user-attachments/assets/dc4c286a-db7b-40bf-b9cd-a18a535e296d" />
+
+<img width="1122" height="371" alt="Képernyőfotó 2026-12-18 - 14 37 52" src="https://github.com/user-attachments/assets/d9d696db-2368-4756-9f63-c46d282c900e" />
+
 
 4. Dokumentum importálása
 
@@ -52,9 +56,6 @@ Megvártam, amíg a rendszer feldolgozta a feltöltött TXT-fájlt. Az importál
 
 Ezután megnyitottam a létrehozott corpust, és a Test in studio lehetőséggel elindítottam a tesztelést.
 
-Képernyőkép:
-
-<!-- Ide kerül az Imported státusz és a corpus képe. -->
 
 5. Tesztkérdések és eredmények
 
@@ -66,9 +67,7 @@ Kapott válasz: 1300 palack.
 
 A válasz helyes, a rendszer megtalálta a dokumentumban szereplő palackszámot.
 
-Képernyőkép:
-
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
+<img width="963" height="299" alt="Képernyőfotó 2026-12-18 - 14 41 25" src="https://github.com/user-attachments/assets/e7caeb37-8dac-43a3-b957-cff2fa836b19" />
 
 2. kérdés – Hány négyzetméter a Gál Tibor Fúzió?
 
@@ -76,9 +75,7 @@ Kapott válasz: 1400 négyzetméter.
 
 A válasz megfelel a forrásban található adatnak.
 
-Képernyőkép:
-
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
+<img width="935" height="306" alt="Képernyőfotó 2026-12-18 - 14 42 07" src="https://github.com/user-attachments/assets/72e7f8b7-8b77-4d52-974b-c874e0180533" />
 
 3. kérdés – Melyik évben alapították a pincészetet?
 
@@ -86,9 +83,8 @@ Kapott válasz: 1993.
 
 A rendszer helyesen különbséget tett a család 1992-es hazatérése és a pincészet 1993-as alapítása között.
 
-Képernyőkép:
+<img width="981" height="276" alt="Képernyőfotó 2026-12-18 - 14 42 47" src="https://github.com/user-attachments/assets/915f735c-9923-4119-8113-aa91e980829b" />
 
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
 
 4. kérdés – Hány pontot adott James Suckling a Pajados 2022-re?
 
@@ -96,9 +92,8 @@ Kapott válasz: 94 pont.
 
 A rendszer helyesen adta vissza a bor értékelését.
 
-Képernyőkép:
+<img width="947" height="312" alt="Képernyőfotó 2026-12-18 - 14 43 36" src="https://github.com/user-attachments/assets/cc7a94e2-35c6-4c9a-ae74-b8e3d2e40b27" />
 
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
 
 5. kérdés – Milyen szőlőfajtákból készül a Pajados Egri Bikavér Grand Superior 2022?
 
@@ -106,9 +101,7 @@ Kapott válasz: Cabernet franc, kadarka, kékfrankos, pinot noir és syrah.
 
 A rendszer a dokumentumban szereplő összes szőlőfajtát megtalálta.
 
-Képernyőkép:
-
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
+<img width="946" height="448" alt="Képernyőfotó 2026-12-18 - 14 44 13" src="https://github.com/user-attachments/assets/0702d607-874d-4a3a-a8bc-62d47369d57a" />
 
 6. kérdés – Hány hektár a Síkhegy dűlő?
 
@@ -116,60 +109,39 @@ Kapott válasz: A dokumentum nem tartalmaz erre vonatkozó információt.
 
 Ezzel azt ellenőriztem, hogy a rendszer képes-e kezelni a hiányzó adatokat, és nem próbál-e olyan információt megadni, amely nem szerepel a forrásban.
 
-Képernyőkép:
+<img width="939" height="288" alt="Képernyőfotó 2026-12-18 - 14 44 56" src="https://github.com/user-attachments/assets/b7efe99b-edeb-4adb-9f4f-d826a0271293" />
 
-<!-- Ide kerül a kérdés és a válasz képernyőképe. -->
 
-6. Grounding Sources ellenőrzése
+6. Grounding Sources 
 
-A válaszok után ellenőriztem a Grounding Sources részt is. A Gemini a válasz mellett vagy alatt forráshivatkozást jelenített meg, amely a feltöltött gal_tibor_pinceszet.txt fájlra mutatott.
+A tesztelés során minden Gemini-válasz alatt megjelent a Grounding Sources rész, amely a felhasznált forrásra mutatott. Itt látható volt a `gal_tibor_pinceszet.txt` fájl neve és a hozzá tartozó hivatkozás.
 
-A hivatkozás megnyitásával ellenőrizni tudtam, hogy a rendszer melyik dokumentumrészletet használta fel a válasz elkészítéséhez.
+Ez azt jelenti, hogy a RAG Engine a válasz elkészítéséhez a feltöltött dokumentumból visszakeresett információkat használta fel. A forráshivatkozás segítségével ellenőrizhető, hogy a válasz melyik dokumentum alapján készült.
 
-Ez azért hasznos, mert így nemcsak a választ látom, hanem azt is, hogy milyen forrás alapján született.
-
-Képernyőkép:
-
-<!-- Ide kerül a Grounding Sources hivatkozást és a TXT-fájl nevét mutató kép. -->
+A képernyőképeken a kérdések és a válaszok mellett ezek a forráshivatkozások is láthatók.
 
 7. Összehasonlítás az első feladattal
 
-Az első feladatban a TXT-fájlt közvetlenül a Studio Chathez csatoltam. A Gemini a beszélgetés részeként kapta meg a dokumentum tartalmát, és abból válaszolt.
+Az első feladatban a  .txt fájlt közvetlenül a Studio Chathez csatoltam. A Gemini a beszélgetés részeként kapta meg a dokumentum tartalmát, és abból válaszolt.
 
-Ebben a feladatban már egy külön corpus-t hoztam létre a RAG Engine segítségével. A dokumentum feldolgozása során a rendszer chunkokra bontja a szöveget, embeddingeket készít, majd a kérdés alapján megkeresi a releváns dokumentumrészeket.
+Ebben a feladatban már egy külön corpust hoztam létre a RAG Engine segítségével. A dokumentum feldolgozása során a rendszer chunkokra bontja a szöveget, embeddingeket készít, majd a kérdés alapján megkeresi a releváns dokumentumrészeket.
 
 A legfontosabb különbség tehát az, hogy az első esetben közvetlenül a feltöltött fájlból dolgozott a modell, míg a második esetben egy külön keresési folyamat segítségével kapta meg a válaszhoz szükséges információkat.
 
-A Grounding Sources hivatkozás további segítséget adott a forrás ellenőrzéséhez.
 
-8. Erőforrások törlése és költségek ellenőrzése
+8. Költségek
 
-A feladat végén elvégeztem a szükséges takarítást, hogy ne maradjanak feleslegesen létrehozott, költséget generáló erőforrások.
+Megnyitottam a Google Cloud Billing → Reports → Live costs by SKU menüpontot, ahol ellenőriztem a létrehozott erőforrásokhoz kapcsolódó költségeket.
 
-Töröltem a létrehozott RAG Engine corpust.
+<img width="1134" height="694" alt="Képernyőfotó 2026-12-18 - 14 47 05" src="https://github.com/user-attachments/assets/e17c340f-835c-401f-9dcf-1dfae72d4282" />
 
-Ellenőriztem, hogy a Spanner tier állapota Unprovisioned legyen.
 
-Töröltem a Cloud Storage bucketet.
-
-Megnyitottam a Billing menüpontot.
-
-A Reports részen belül a Live costs by SKU nézetben ellenőriztem a költségeket.
-
-Képernyőkép:
-
-<!-- Ide kerül a takarítás és a Billing ellenőrzésének képe. -->
-
-Összesítés és tapasztalatok
-
-A második feladat során sikerült megismernem a Google Cloud RAG Engine működését, és létrehoztam egy külön corpus-t a korábban használt borászati dokumentumból.
+Tapasztalatok
 
 A tesztkérdések alapján a rendszer megfelelően visszakereste a szükséges információkat. A hiányzó adatot tartalmazó kérdésnél sem próbált találgatni, hanem jelezte, hogy a dokumentumban nem található meg a keresett információ.
 
 Számomra a legfontosabb különbség az első feladathoz képest az, hogy itt már külön dokumentumfeldolgozás és visszakeresés történik. A chunkolás és az embeddingek segítségével a rendszer a kérdéshez kapcsolódó dokumentumrészeket tudja előkeresni.
 
-A Grounding Sources különösen hasznosnak bizonyult, mert a válaszok forrása is ellenőrizhetővé vált.
+Bár mindkét feladatban ugyanazt a Gemini 3.8 Flash modellt használtam, a második, RAG Engine megoldásnál a válaszok jóval lassabban érkeztek meg. Ennek oka lehet a dokumentumrészek visszakeresése és a RAG folyamat többletlépése az egyszerű fájlfeltöltéses megoldáshoz képest.
 
-A gyakorlat végén a létrehozott erőforrásokat töröltem, és a Billing felületen is ellenőriztem a költségeket.
-
-Összességében ez a feladat már jól bemutatta, hogyan lehet egy saját dokumentumból kereshető tudásbázist létrehozni, és azt egy Gemini-alapú rendszerben használni.
+Összességében ez a feladat már jól bemutatta, hogyan lehet egy saját dokumentumból kereshető tudásbázist létrehozni, és azt egy Gemini alapú rendszerben használni.
